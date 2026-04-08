@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Source+Sans+Pro:wght@400;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Quicksand", sans-serif;
+
+  --color-sky-blue: #00BAFF;
+  --color-bright-red: #FF3B30;
+  --color-electric-blue: #00AEEF;
+  --color-deep-purple: #662D91;
+  --color-bright-orange: #F7941D;
+  
+  --color-deep-slate: #2D3E4E;
+  --color-white: #FFFFFF;
+
+  --radius-kiwi: 12px;
+  --shadow-soft: 0px 4px 20px rgba(0,0,0,0.05);
+}
+
+@layer base {
+  body {
+    @apply font-sans text-deep-slate bg-white antialiased leading-relaxed;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold tracking-tight;
+  }
+}
+
+.kiwi-card {
+  @apply bg-white rounded-kiwi shadow-soft border border-slate-50;
+}
+
+.pill-button {
+  @apply rounded-full px-8 py-3 font-display font-bold text-white transition-transform hover:scale-105 active:scale-95;
+}
+
+.glass-nav {
+  @apply backdrop-blur-md bg-white/90 border-b border-slate-100;
+}
+
